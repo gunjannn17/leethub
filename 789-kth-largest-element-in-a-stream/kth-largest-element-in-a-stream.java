@@ -5,14 +5,13 @@ public KthLargest(int k, int[] nums) {
 limit=k;
 pq=new PriorityQueue<>();
 for(int i=0;i<nums.length;i++){
-pq.add(nums[i]);
-if(pq.size()>limit){
-    pq.poll();
+add(nums[i]);
+
 }
 
 }
         
-    }
+    
     
     public int add(int val) {
       pq.add(val);
